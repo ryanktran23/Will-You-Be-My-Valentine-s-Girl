@@ -3,7 +3,7 @@ const maxNoClicks = 4;
 const minNoScale = 0.65;
 let noScale = 1;
 let yesScale = 1; // This now tracks the scaling factor directly
-const gifElement = document.getElementById("togepi-gif");
+const gifElement = document.getElementById("psyduck-gif");
 const noButton = document.getElementById("no-btn");
 const yesButton = document.getElementById("yes-btn");
 const buttonContainer = document.querySelector(".btn-container");
@@ -11,9 +11,9 @@ const yesButtonStyle = window.getComputedStyle(yesButton);
 const maxYesWidth = parseFloat(yesButtonStyle.maxWidth);
 
 // array of gifs - in order
-const gifs = ["assets/images/togepi-happy.gif", "assets/images/togepi-sad-1.gif", "assets/images/togepi-sad-2.gif", "assets/images/togepi-crying.gif"];
+const gifs = ["assets/images/psyduck-happy.gif", "assets/images/psyduck-sad-1.gif", "assets/images/psyduck-sad-2.gif", "assets/images/psyduck-crying.gif"];
 // array of messages
-const buttonMessages = ["Are you sure??", "Pookie please", "Pookie PLEASE", "You can't do this to me!"];
+const buttonMessages = ["Are you sure??", "Baby please", "Sugar Dumpling PLEASE", "You can't do this to me!"];
 
 // no button clicked
 noButton.addEventListener("click", () => {
